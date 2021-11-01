@@ -1,22 +1,14 @@
 # Server
 
-
-
-
-
 # Channel 
 
+# Live Chat
 
-
-# Public Message (Live Chat) 
-
-
-# Private Message (Direct Messaging) 
-
+# Direct Messaging 
 
 # Profile 
 
-
+## Video / Audio Chat 
 
 
 
